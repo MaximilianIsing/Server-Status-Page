@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Status Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <video id="background-video" autoplay muted loop playsinline>
+        <source src="background.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+        <header>
+            <h1>Server Status Dashboard</h1>
+            <p class="subtitle">Real-time monitoring of all servers</p>
+        </header>
+        
+        <div class="grid-container">
+            <div class="server-card" data-server="snapwise">
+                <div class="server-header">
+                    <h2>SNAPwise Server</h2>
+                    <div class="status-indicator" id="status-snapwise">
+                        <div class="status-row">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Checking...</span>
+                        </div>
+                        <div class="ping-text" id="ping-snapwise"></div>
+                    </div>
+                </div>
+                <div class="server-url">snapwise.nyc</div>
+                <div class="chart-container">
+                    <div class="chart-title">Response Time (Last 24 Hours)</div>
+                    <div class="bar-chart" id="chart-snapwise"></div>
+                </div>
+            </div>
+
+            <div class="server-card" data-server="stagify">
+                <div class="server-header">
+                    <h2>Stagify Server</h2>
+                    <div class="status-indicator" id="status-stagify">
+                        <div class="status-row">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Checking...</span>
+                        </div>
+                        <div class="ping-text" id="ping-stagify"></div>
+                    </div>
+                </div>
+                <div class="server-url">stagify.ai</div>
+                <div class="chart-container">
+                    <div class="chart-title">Response Time (Last 24 Hours)</div>
+                    <div class="bar-chart" id="chart-stagify"></div>
+                </div>
+            </div>
+
+            <div class="server-card" data-server="stagify-agent">
+                <div class="server-header">
+                    <h2>Stagify Agent Emailer</h2>
+                    <div class="status-indicator" id="status-stagify-agent">
+                        <div class="status-row">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Checking...</span>
+                        </div>
+                        <div class="ping-text" id="ping-stagify-agent"></div>
+                    </div>
+                </div>
+                <div class="server-url">stagify-agent-emailer.onrender.com</div>
+                <div class="chart-container">
+                    <div class="chart-title">Response Time (Last 24 Hours)</div>
+                    <div class="bar-chart" id="chart-stagify-agent"></div>
+                </div>
+            </div>
+
+            <div class="server-card" data-server="quotely">
+                <div class="server-header">
+                    <h2>Quotely Server</h2>
+                    <div class="status-indicator" id="status-quotely">
+                        <div class="status-row">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Checking...</span>
+                        </div>
+                        <div class="ping-text" id="ping-quotely"></div>
+                    </div>
+                </div>
+                <div class="server-url">quotely-rmgh.onrender.com</div>
+                <div class="chart-container">
+                    <div class="chart-title">Response Time (Last 24 Hours)</div>
+                    <div class="bar-chart" id="chart-quotely"></div>
+                </div>
+            </div>
+
+            <div class="server-card" data-server="pathpal">
+                <div class="server-header">
+                    <h2>Path Pal Server</h2>
+                    <div class="status-indicator" id="status-pathpal">
+                        <div class="status-row">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Checking...</span>
+                        </div>
+                        <div class="ping-text" id="ping-pathpal"></div>
+                    </div>
+                </div>
+                <div class="server-url">pathpal.us</div>
+                <div class="chart-container">
+                    <div class="chart-title">Response Time (Last 24 Hours)</div>
+                    <div class="bar-chart" id="chart-pathpal"></div>
+                </div>
+            </div>
+
+            <div class="server-card" data-server="pathpal-scanner">
+                <div class="server-header">
+                    <h2>Path Pal Scanner Server</h2>
+                    <div class="status-indicator" id="status-pathpal-scanner">
+                        <div class="status-row">
+                            <span class="status-dot"></span>
+                            <span class="status-text">Checking...</span>
+                        </div>
+                        <div class="ping-text" id="ping-pathpal-scanner"></div>
+                    </div>
+                </div>
+                <div class="server-url">path-pal-college-scanner.onrender.com</div>
+                <div class="chart-container">
+                    <div class="chart-title">Response Time (Last 24 Hours)</div>
+                    <div class="bar-chart" id="chart-pathpal-scanner"></div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Last updated: <span id="last-update">Never</span></p>
+            <p>Next check in: <span id="next-check">30:00</span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
